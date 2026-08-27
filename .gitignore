@@ -1,0 +1,55 @@
+# Public repository safety boundary: never commit protected inputs or
+# generated patient-level/intermediate products.
+
+# Restricted clinical and imaging inputs
+clinical_data*.xlsx
+*.xlsx
+images/
+images_all/
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.dcm
+*.json
+
+# Restricted/preprocessed feature sources commonly kept beside the code
+data/
+raw/
+data_v3_adaptive/
+data_v4_structured/
+data_v10_landmark_prior_roi/
+
+# Generated experiment products
+outputs/
+results/
+figures/
+reports/
+embeddings/
+cache/
+experiments/**/data/
+experiments/**/features/
+experiments/**/results/
+experiments/**/figures/
+experiments/**/reports/
+experiments/**/cache/
+experiments/**/embeddings/
+*.csv
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.pdf
+
+# Local environments and editor files
+.venv/
+.conda/
+.mypy_cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.env
+.env.*
